@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bruder</title>
+  <div>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    body {
+      background: #0f1115;
+      color: #fff;
+      min-height: 100vh;
+    }
+
+    .hero {
+      position: relative;width: 100%;min-height: 100vh;display: flex;overflow: hidden;
+    }
+
+    .hero-text {
+      width: 58%;
+      padding: 120px 60px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      z-index: 2;
+    }
+
+    .line {
+      width: 90px;
+      height: 4px;
+      background: #ff6b3d;
+      margin-bottom: 35px;
+      border-radius: 3px;
+    }
+
+    .hero-text h1 {
+      font-size: clamp(3rem, 6vw, 5.5rem);
+      line-height: 1.05;
+      font-weight: 700;
+      letter-spacing: -2px;
+      max-width: 900px;
+      text-shadow: 0 8px 20px rgba(0,0,0,0.35);
+      span{
+        color: #e39e15;
+      }
+    }
+
+
+    .hero-image {
+      width: 42%;
+      position: relative;
+      background: url("./Bruder4.jpeg") center center / cover no-repeat;
+      min-height: 100vh;
+      margin-bottom: 20px;
+    }
+
+    .hero-image::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(to left, rgba(15,17,21,0.2), rgba(15,17,21,0.65));
+    }
+
+    @media (max-width: 900px) {
+      .hero {
+        flex-direction: column;
+      }
+
+      .hero-text,
+      .hero-image {
+        width: 100%;
+      }
+
+      .hero-text {
+        padding: 80px 25px 40px;
+      }
+
+      .hero-image {
+        min-height: 400px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+      <div>
+            <section class="hero">
+                  <div class="hero-text">
+                        <div class="line"></div>
+                        <h1>
+                        Cerveceria Ruta 55: <span >Una experiencia que conecta.</span>
+                        
+                        </h1>
+                  </div>
+
+                  <div class="hero-image"></div>
+            </section>
+            <div>
+                  
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, sans-serif;
+}
+
+body{
+    background:#0f0f0f;
+    color:white;
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:40px;
+}
+
+.contenedor{
+    display:flex;
+    gap:30px;
+    flex-wrap:wrap;
+    justify-content:center;
+}
+
+.card{
+    width:320px;
+    background:#1a1a1a;
+    border:2px solid transparent;
+    cursor:pointer;
+    overflow:hidden;
+    transition:.3s;
+    position:relative;
+}
+
+.card:hover{
+    transform:translateY(-5px);
+}
+
+.card.activa{
+    border:2px solid #d4af37;
+    transform:scale(1.03);
+    box-shadow:0 0 20px rgba(212,175,55,.5);
+}
+
+.imagen{
+    height:220px;
+    overflow:hidden;
+}
+
+.imagen img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+}
+
+.numero{
+    position:absolute;
+    top:190px;
+    right:20px;
+    font-size:40px;
+    font-weight:bold;
+    color:rgba(255,255,255,.3);
+}
+
+.contenido{
+    padding:25px;
+}
+
+.ubicacion{
+    display:inline-block;
+    background:#222;
+    color:#d4af37;
+    font-size:12px;
+    padding:5px 10px;
+    margin-bottom:15px;
+    font-weight:bold;
+}
+
+h2{
+    color:#d4af37;
+    margin-bottom:10px;
+}
+
+.subtitulo{
+    color:#cfcfcf;
+    font-size:14px;
+    margin-bottom:15px;
+    text-transform:uppercase;
+}
+
+.descripcion{
+    color:#e0e0e0;
+    line-height:1.5;
+    margin-bottom:20px;
+}
+
+.boton{
+    color:#d4af37;
+    font-weight:bold;
+    letter-spacing:1px;
+}
+
+.horizontal {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    width: 700px;
+    background: #1a1a1a;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.horizontal .contenido {
+    width: 50%;
+    padding: 20px;
+}
+
+.horizontal .video {
+    width: 50%;
+}
+
+.horizontal video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.boton{
+  background: linear-gradient(135deg, #c89b3c, #6b4f3b);
+  color: white;
+  padding: 12px 25px;
+  font-size: 18px;
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+  font-family: 'Georgia', serif;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+  transition: all 0.3s ease;
+}
+
+/* Efecto al pasar el mouse */
+.boton:hover {
+  transform: scale(1.1);
+  background: linear-gradient(135deg, #e6b85c, #8a6748);
+}
+
+/* Efecto al hacer clic */
+.boton:active {
+  transform: scale(0.95);
+
+  
+}
+</style>
+</head>
+<body>
+
+<div class="contenedor">
+
+    <div class="card">
+            <div class="imagen">
+                  <img src="./Bruder1.jpeg" alt="">
+            </div>
+            <div class="numero">01</div>
+
+            <div class="contenido">
+            
+
+                  <h2>Ubicacion</h2>
+
+
+
+                  <p class="descripcion">
+                    El Bruder Pub de Duitama es un destacado bar de cerveza y cocina artesanal ubicado en pleno centro de la ciudad. Se sitúa exactamente en la Carrera 16 #16-36 (Seguendo Piso), justo enfrente de la emblemática Plaza de los Libertadores.
+                  </p>
+
+                  
+            </div>
+      </div>
+
+      <div class="card">
+            <div class="imagen">
+                  <img src="./Bruder2.jpeg" alt="">
+            </div>
+            <div class="numero">02</div>
+
+            <div class="contenido">
+                  
+
+                  <h2>Horario</h2>
+
+
+                  <p class="descripcion">
+                  Horarios de AtenciónLunes: 5:00 PM – 10:00 PMMartes: 4:00 PM – 10:00 PMMiércoles: 5:00 PM – 10:30 PMJueves: 4:00 PM – 11:30 PMViernes y Sábados: 4:00 PM – 12:30 AM (los días con mayor afluencia)Domingos: Cerrado
+                  </p>
+
+                  
+            </div>
+      </div>
+
+      <div class="card">
+            <div class="imagen">
+                  <img src="./Bruder3.jpeg" alt="">
+            </div>
+            <div class="numero">03</div>
+
+            <div class="contenido">
+            
+
+                  <h2>¿como es la tematica ?</h2
+
+
+                        
+                  <p class="descripcion">
+                  El pub de Bruder Duitama tiene un ambiente parchado, moderno y alternativo, ideal para ir en grupo de amigos o en pareja. Mezcla de forma perfecta el estilo de un pub cervecero de herencia alemana con la calidez boyacense 
+                  </p>
+
+                  
+            </div>
+      </div>
+
+      
+
+      <div class="card">
+            <div class="imagen">
+                  <img src="./Bruder.jpeg" alt="">
+            </div>
+            <div class="numero">04</div>
+
+            <div class="contenido">
+            
+
+                  <h2>¿Que cervezas encuentras?</h2>
+
+
+                  <p class="descripcion">
+                    Bruder Rubia (Pilsen Lager): Muy suave, ligera y refrescante, hecha con agua pura de montaña y técnicas alemanas tradicionales. Tiene 4.5% de alcohol. [ 1 ,  2 ]Bruder Roja (Vienna Lager): Una cerveza balanceada con notas herbales y toques acaramelados sutilmente dulces al inicio. Cuenta con 4.5% de alcohol. [ 1 ,  2 ]Bruder Trigo (Villa de Leyva): De estilo Witbier, es una cerveza turbia muy refrescante que incorpora trigo y un sutil toque de miel de caña. 
+                    Bruder Maracuyá: Cerveza de estilo Belgian Ale, dorada, ligera, semi-cítrica y de cuerpo bajo, ideal para quienes buscan algo tropical.Bruder Piña-Durazno: Estilo Fruit American Wheat, elaborada con frutas frescas de regiones tropicales colombianas que le dan un aroma dulce y afrutado.Fuego Verde: Una de las apuestas más exóticas de la casa, destacada por sus notas refrescantes de jengibre.
+
+                  </p>
+            </div>
+            
+      </div>
+
+
+      <div class="card horizontal">
+    
+    
+
+  <div class="video">
+        <img src="./Bruder.jpeg" alt="">
+    </div>
+
+</div>
+<a style="text-decoration: none; margin: 20px 0;" href="./index.html">
+  <butto class="boton">
+    Volver a la ruta cervecera
+  </button>
+</a>
+</div>
+
+<script>
+const cards = document.querySelectorAll('.card');
+
+cards.forEach(card => {
+    card.addEventListener('click', () => {
+
+        cards.forEach(c => c.classList.remove('activa'));
+
+        card.classList.add('activa');
+    });
+});
+</script>
+            </div>
+      <div>
+      
+</div>
+
+<div style="background-color:#25211c; color:rgb(208, 165, 21); text-align:center;padding:20px;margin-top:auto;"> 
+
+<h4 id="Creditos"></h4>
+<p> creado por: Nicolas Rodriguez con ayuda de inteligencia artificial2026</p> 
+</div>
+
+
+
+
+
+
+
+
+</body>
+</html>
